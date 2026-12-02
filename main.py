@@ -97,9 +97,11 @@ class Bot:
                 if kind == "anchor":
                     self.anchor_qty[sym] += qty
                 else:
+                    # Entry bar is the seq the buy was DECIDED on (stored in
+                    # pending): the fill's decided_bar/fill_bar are bar TIMES
+                    # in ms, not seqs, so they must not be used as bar counts.
                     self.lots[(name, sym)] = {
-                        "qty": qty, "price": price,
-                        "bar": int(fill["fill_bar"]) - 1,
+                        "qty": qty, "price": price, "bar": info[3],
                     }
             else:  # sell fill
                 if kind == "anchor":
