@@ -48,7 +48,7 @@ AX_REBUY_SIZE = 200_000_000
 LOTS = (
     {"name": "L", "syms": ("NVDAX", "TSLAX"), "size": 150_000_000,
      "k": 60, "thr": 50, "tp": 250, "sl": 50, "hold": 480},
-    {"name": "S", "syms": ("NVDAX", "TSLAX"), "size": 110_000_000,
+    {"name": "S", "syms": ("NVDAX", "TSLAX"), "size": 100_000_000,
      "k": 3, "thr": 70, "tp": 100, "sl": 15, "hold": 60},
     {"name": "T5", "syms": ("TSLAX",), "size": 110_000_000,
      "k": 5, "thr": 25, "tp": 150, "sl": 25, "hold": 240},
